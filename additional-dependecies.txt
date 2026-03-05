@@ -1,0 +1,4 @@
+bcrypt = to hash passwords
+mongodb = for database
+mongoose = help to manage mongodb
+next-auth
