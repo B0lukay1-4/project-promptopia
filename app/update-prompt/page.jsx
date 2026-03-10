@@ -1,4 +1,6 @@
 "use client";
+
+export const dynamic = "force-dynamic";
 import { useState, useEffect } from "react";
 import { useSession } from "next-auth/react"; //this will allow us know which user is logged in
 import { useRouter,useSearchParams } from "next/navigation"; //this will allow us to redirect the user to another page after creating a prompt
